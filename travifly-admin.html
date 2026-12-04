@@ -47,8 +47,8 @@ button:disabled{opacity:.6;cursor:wait}.gold{background:var(--gold);color:#17243
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL='https://fbnfucffgklyfmgfvwnw.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY='sb_publishable_p7ZAUq7k7MSmRqfsYT3K1w_C3yin1iS';
+const SUPABASE_URL='https://fbnfucffgklyfmgfuwnw.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_p7ZAUq7k7MSmRqfsYT3K1w_B3yin1iS';
 const client=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
 const $=id=>document.getElementById(id);
 function notice(id,msg,type=''){const el=$(id);el.textContent=msg;el.className='notice '+type;el.style.display='block'}
