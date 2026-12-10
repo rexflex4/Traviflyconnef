@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b3a">
+<meta name="description" content="Discover destinations, explore holiday packages and send flight, hotel and travel enquiries with Travifly.">
+<title>Travifly | Your Journey, Our Priority</title>
+<style>
+:root{--navy:#071b3a;--blue:#123d75;--gold:#d9b56d;--ink:#17243a;--muted:#68778b;--cream:#f7f5f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}section[id]{scroll-margin-top:92px}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1140px,92%);margin:auto}
+.top{background:#04132b;color:#dce5f2;text-align:center;padding:8px;font-size:12px}.top b{color:var(--gold)}
+header{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);z-index:5;border-bottom:1px solid #e8ebf0}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:25px;font-weight:900;color:var(--navy);letter-spacing:-1px}.logo span{color:#bd8e3e}.mark{display:inline-grid;place-items:center;width:40px;height:40px;margin-right:9px;border-radius:13px;background:linear-gradient(145deg,#fff0c9 0%,#d9b56d 48%,#a8752d 100%);color:#071b3a;box-shadow:inset 0 2px 3px #fff9,0 5px 12px #071b3a30;vertical-align:middle}.mark svg{width:27px;height:27px;filter:drop-shadow(0 2px 1px #fff8)}nav{display:flex;gap:22px;font-size:14px;font-weight:bold;color:#40506a}nav a:hover{color:#b18338}.tools{display:flex;gap:8px;align-items:center}select{border:1px solid #e3e7ed;border-radius:8px;padding:9px;background:white;color:#40506a;max-width:110px}.btn{display:inline-block;border:0;border-radius:10px;padding:13px 18px;font-weight:bold;cursor:pointer}.gold{background:linear-gradient(135deg,#e5c47f,#c99b4e);color:#081b37}.dark{background:var(--navy);color:white}.hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#031127eF,#0311279c 55%,#03112720),url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1900&q=85') center/cover}.hero-copy{max-width:610px;padding:80px 0;position:relative;z-index:2}.hero-inner{width:min(1140px,92%);margin:auto;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px}.hero-inner .wrap{width:100%;margin:0}.hero-art{height:430px;position:relative;display:grid;place-items:center;perspective:1000px;isolation:isolate}.globe-orbit{position:absolute;width:330px;height:330px;border:1px solid #e6c47e88;border-radius:50%;transform:rotateX(68deg) rotateZ(-18deg);box-shadow:0 0 0 22px #ffffff08,0 0 0 48px #ffffff05}.globe-core{width:250px;height:250px;border-radius:50%;position:relative;background:radial-gradient(circle at 30% 24%,#9bd5e8 0 7%,#2c78a5 24%,#123d75 56%,#071b3a 78%);box-shadow:inset -24px -22px 38px #020b1caa,inset 12px 10px 28px #ffffff55,0 28px 45px #0008;transform:rotate(-18deg);overflow:hidden}.globe-core:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 35% 35%,#74a96d 0 12%,transparent 13%),radial-gradient(ellipse at 65% 60%,#7cae71 0 15%,transparent 16%),radial-gradient(ellipse at 48% 78%,#6d9e68 0 8%,transparent 9%);opacity:.9}.globe-core:after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,#ffffff55,transparent 35% 70%,#0008)}.flight-path{position:absolute;width:355px;height:155px;border:2px dashed #e6c47eaa;border-color:#e6c47eaa transparent transparent transparent;border-radius:50%;transform:rotate(-24deg);top:125px;left:50%;translate:-50% 0}.plane-chip{position:absolute;top:96px;right:15%;font-size:31px;transform:rotate(-20deg);filter:drop-shadow(0 8px 6px #0008)}.float-card{position:absolute;background:linear-gradient(145deg,#fffffffa,#eaf0f8f2);color:#10284a;border:1px solid #ffffffaa;border-radius:15px;padding:12px 15px;box-shadow:0 18px 35px #0005;backdrop-filter:blur(8px);font-size:12px;min-width:142px;transform:rotateY(-12deg) rotateX(5deg)}.float-card b{display:block;font-size:14px;color:#071b3a}.float-card small{color:#64748b}.float-one{left:0;top:80px}.float-two{right:0;bottom:82px;transform:rotateY(12deg) rotateX(5deg)}.float-pill{position:absolute;bottom:35px;left:18%;background:#d9b56d;color:#071b3a;padding:8px 14px;border-radius:30px;font-size:11px;font-weight:900;box-shadow:0 9px 18px #0005}.eyebrow{color:#e6c47e;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.05;letter-spacing:-2px;margin:18px 0}.hero h1 em{color:#e6c47e;font-style:normal}.hero p{font-size:18px;color:#e2eaf5;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.outline{border:1px solid #ffffff88;color:white;background:#ffffff12}.search{position:relative;margin-top:-48px;background:white;padding:18px;border-radius:16px;box-shadow:0 18px 45px #071b3a20;display:grid;grid-template-columns:1.1fr 1.3fr 1fr 1fr auto;gap:12px;align-items:end}.field label{display:block;font-size:11px;font-weight:800;color:#69778b;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #e3e7ed;border-radius:8px;background:white;color:#24334c;font:inherit}.quick-extra{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:12px;background:#f8f9fb;border:1px solid #e8ebf0;border-radius:12px}.quick-extra:empty{display:none}.quick-extra .field label{font-size:10px}.quick-extra .field input,.quick-extra .field select{padding:10px;font-size:14px}.quick-help{grid-column:1/-1;margin:0;color:#68778b;font-size:12px}@media(max-width:750px){.search{grid-template-columns:1fr 1fr}.search>.field:first-child,.search>.field:nth-child(2),.quick-extra,.search>button{grid-column:1/-1}.quick-extra{grid-template-columns:1fr 1fr}}@media(max-width:420px){.quick-extra{grid-template-columns:1fr}}.section{padding:82px 0}.soft{background:var(--cream)}.kicker{color:#a8792e;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:8px 0}.intro{color:var(--muted);max-width:620px}.destinations{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.destination{height:310px;position:relative;border-radius:15px;overflow:hidden;color:white}.destination img{width:100%;height:100%;object-fit:cover;transition:.4s}.destination:hover img{transform:scale(1.06)}.destination:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#06162ee8)}.destination div{position:absolute;z-index:1;bottom:16px;left:18px}.destination small{color:#e6c47e;text-transform:uppercase;letter-spacing:1px}.destination h3{margin:3px 0;font-size:22px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:28px}.service{background:white;border:1px solid #e7eaf0;border-radius:14px;padding:25px}.service .ico{font-size:25px;color:#a8792e;background:#f8f0df;border-radius:12px;width:48px;height:48px;display:grid;place-items:center}.service h3{color:var(--navy);margin:15px 0 5px}.service p{font-size:14px;color:var(--muted)}.service a{font-size:13px;font-weight:bold;color:#a8792e}.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about img{width:100%;height:420px;object-fit:cover;border-radius:18px}.about p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0;font-size:13px;font-weight:bold}.ticks b{color:#a8792e;margin-right:6px}.cta{background:linear-gradient(120deg,#071b3a,#123d75);border-radius:20px;padding:42px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{color:white;margin:7px 0}.cta p{color:#cfdae8;margin:0}.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;margin-top:25px}.contact-info{background:var(--navy);color:white;padding:28px;border-radius:15px}.contact-info p{color:#cbd6e5}.contact-info strong{display:block;color:#e6c47e;font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-top:20px}.form{border:1px solid #e7eaf0;border-radius:15px;padding:26px}.form h3{margin-top:0;color:var(--navy)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.wide{grid-column:1/-1}textarea{min-height:105px;resize:vertical}.note{font-size:12px;color:var(--muted);margin-top:10px}.message{display:none;background:#edf8ef;color:#216b37;border-radius:8px;padding:10px;margin-top:10px;font-size:13px}.message.show{display:block}footer{background:#04132b;color:#cbd6e5;padding:48px 0 20px}.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:25px}.foot h4{color:#e6c47e;text-transform:uppercase;font-size:12px}.foot a{display:block;font-size:13px;margin:8px 0}.foot p{font-size:13px;color:#aab8cb}.copy{border-top:1px solid #ffffff22;margin-top:30px;padding-top:16px;font-size:11px;color:#91a1b7}
+
+.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.package-card{background:#fff;border:1px solid #e7eaf0;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px #071b3a0b}
+.package-card img{width:100%;height:205px;object-fit:cover;display:block}
+.package-body{padding:19px}
+.package-body small{color:#a8792e;font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:10px}
+.package-body h3{color:var(--navy);margin:6px 0;font-size:20px}
+.package-body p{color:var(--muted);font-size:13px}
+.package-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:15px 0;color:#536178;font-size:12px}
+.package-price{font-weight:900;color:var(--navy);font-size:18px}
+.destination-dialog{display:none;position:fixed;inset:0;z-index:20;background:#04132bd9;padding:20px;align-items:center;justify-content:center}.destination-dialog.open{display:flex}.destination-dialog-card{position:relative;background:#fff;border-radius:18px;overflow:hidden;width:min(650px,100%);max-height:90vh;overflow-y:auto;box-shadow:0 25px 80px #0005}.destination-dialog-card>img{display:block;width:100%;height:260px;object-fit:cover}.destination-dialog-content{padding:25px}.destination-dialog-content h2{margin:7px 0;color:var(--navy)}.destination-dialog-content p{color:var(--muted)}.dialog-close{position:absolute;right:12px;top:12px;z-index:1;border:0;border-radius:50%;width:40px;height:40px;background:#fff;color:var(--navy);font-size:27px;cursor:pointer;box-shadow:0 2px 10px #0003}.btn:disabled{opacity:.65;cursor:wait}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:0}.hero-copy{padding:65px 0 10px}.hero-art{height:340px;margin-top:-8px}.globe-core{width:205px;height:205px}.globe-orbit{width:275px;height:275px}.flight-path{width:300px;top:95px}.float-one{left:7%;top:45px}.float-two{right:6%;bottom:48px}nav{gap:12px}.search{grid-template-columns:repeat(2,1fr)}.search button{grid-column:1/-1}.destinations{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 0}.nav nav{order:3;width:100%;overflow:auto;padding:7px 0}.nav nav a{white-space:nowrap}.tools select{display:none}.hero{min-height:540px}.hero-copy{padding:65px 0 8px}.hero-art{height:290px}.globe-core{width:175px;height:175px}.globe-orbit{width:230px;height:230px}.flight-path{width:250px;top:78px}.float-card{min-width:116px;padding:9px 11px;font-size:10px}.float-card b{font-size:12px}.float-one{left:0;top:32px}.float-two{right:0;bottom:30px}.plane-chip{top:48px;right:13%;font-size:25px}.hero p{font-size:16px}.search{grid-template-columns:1fr;margin-top:-35px}.search button{grid-column:auto}.section{padding:60px 0}.destinations{gap:10px}.destination{height:230px}.destination div{left:12px;bottom:12px}.destination h3{font-size:18px}.services{grid-template-columns:1fr}.package-grid{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr}.about img{height:300px}.ticks{grid-template-columns:1fr}.cta{display:block;padding:28px}.cta .btn{margin-top:20px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){.destinations{grid-template-columns:1fr}.destination{height:260px}.foot{grid-template-columns:1fr}}
+
+.listing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.listing-card{background:#fff;border:1px solid #e7eaf0;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px #071b3a0b}
+.listing-card img{width:100%;height:175px;object-fit:cover;display:block}
+.listing-body{padding:18px}.listing-body h3{margin:4px 0;color:var(--navy);font-size:18px}
+.listing-body p{font-size:13px;color:var(--muted);margin:7px 0}
+.listing-price{font-weight:900;color:var(--navy);font-size:18px;margin:12px 0}
+.listing-note{font-size:12px;color:var(--muted);margin-top:15px}
+@media(max-width:900px){.listing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.listing-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><b>TRAVEL WITH CONFIDENCE</b> — Discover more. Worry less.</div>
+<header><div class="wrap nav">
+<a class="logo" href="#home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="11.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 16h22M16 4.5c3.3 3.2 5 7 5 11.5s-1.7 8.3-5 11.5c-3.3-3.2-5-7-5-11.5s1.7-8.3 5-11.5Z" stroke="currentColor" stroke-width="1.35"/><path d="m8.5 21 13-10-4 9-3.2-2.3L8.5 21Z" fill="currentColor"/></svg></span>Travi<span>fly</span></a>
+<nav><a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#travel-options">Flights & Hotels</a><a href="#services">Travel services</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+<div class="tools"><select id="language" aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="pt">Português</option><option value="ar">العربية</option><option value="sw">Kiswahili</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="de">Deutsch</option></select><select id="currency" aria-label="Currency"><option>NGN ₦</option><option>USD $</option><option>GBP £</option><option>EUR €</option><option>AED د.إ</option><option>ZAR R</option><option>CAD $</option><option>AUD $</option><option>JPY ¥</option><option>CNY ¥</option></select><a class="btn dark" href="#contact">Plan a trip</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="wrap"><div class="hero-copy"><span class="eyebrow">The world is waiting</span><h1>Make every journey<br><em>worth remembering.</em></h1><p>From the first idea to the final destination, Travifly helps you explore travel possibilities and connect with travel options around the world.</p><div class="actions"><a class="btn gold" href="#contact">Start your journey →</a><a class="btn outline" href="#destinations">Explore destinations</a></div></div></div><div class="hero-art" aria-label="Decorative three-dimensional travel globe"><div class="globe-orbit"></div><div class="flight-path"></div><div class="globe-core"></div><div class="plane-chip" aria-hidden="true">✈</div><div class="float-card float-one"><small>YOUR NEXT DESTINATION</small><b>Explore the world</b><small>One journey at a time</small></div><div class="float-card float-two"><small>TRAVEL WITH CONFIDENCE</small><b>Travifly ✦</b><small>Your Journey, Our Priority.</small></div><div class="float-pill">FLIGHTS · HOTELS · HOLIDAYS</div></div></div></section>
+<div class="wrap"><form class="search" id="quickForm">
+<div class="field"><label for="tripType">I'm interested in</label><select id="tripType"><option>Flights</option><option>Hotels</option><option>Holiday packages</option><option>Tour experiences</option><option>Airport transfers</option></select></div>
+<div class="field"><label for="destination">Destination</label><input id="destination" placeholder="Where would you like to go?"></div>
+<div class="field"><label for="date">Travel date</label><input id="date" type="date"></div>
+<div class="field"><label for="travellers" id="travellersLabel">Travellers</label><select id="travellers"><option>1 traveller</option><option>2 travellers</option><option>3 travellers</option><option>4 travellers</option><option>5+ travellers</option></select></div>
+<div class="quick-extra" id="quickExtra" aria-live="polite"></div>
+<button class="btn gold" type="submit">Continue →</button></form></div>
+<section class="section" id="destinations"><div class="wrap"><span class="kicker">Find your next escape</span><h2>Explore the world with Travifly</h2><p class="intro">Explore destinations added by the Travifly team across continents. Your next story could begin anywhere.</p>
+<div class="destinations" id="destinationCards">
+  <p class="intro">Loading published destinations...</p>
+</div></div></section>
+<section class="section soft" id="packages"><div class="wrap">
+  <span class="kicker">Trips worth remembering</span>
+  <h2>Featured holiday packages</h2>
+  <p class="intro">Explore travel packages published by the Travifly team. Send us an enquiry to discuss availability and details.</p>
+  <div class="package-grid" id="packageCards"><p class="intro">Loading available packages...</p></div>
+</div></section>
+<section class="section soft" id="services"><div class="wrap"><span class="kicker">Travel made simpler</span><h2>Explore our travel services</h2><p class="intro">Tell us what you need. We’ll help you find a suitable next step, through partner booking options when available or a direct enquiry.</p>
+<div class="services">
+<article class="service"><div class="ico">✈</div><h3>Flight options</h3><p>Explore local and international flight possibilities and partner booking options when available.</p><a href="#contact" aria-label="Enquire about flights">Enquire about flights →</a></article>
+<article class="service"><div class="ico">⌂</div><h3>Hotels & stays</h3><p>Discover accommodation ideas for business trips, family holidays and longer stays.</p><a href="#contact" aria-label="Enquire about hotels">Find a place to stay →</a></article>
+<article class="service"><div class="ico">☼</div><h3>Holiday packages</h3><p>Make room for memorable experiences with destination ideas and trip-planning enquiries.</p><a href="#contact" aria-label="Enquire about holiday packages">Plan a holiday →</a></article>
+<article class="service"><div class="ico">◎</div><h3>Tours & experiences</h3><p>Explore cultural attractions, guided experiences, sightseeing and activities.</p><a href="#contact">Explore experiences →</a></article>
+<article class="service"><div class="ico">▣</div><h3>Airport transfers</h3><p>Ask about transport between the airport, your accommodation and key stops.</p><a href="#contact">Ask about transfers →</a></article>
+<article class="service"><div class="ico">◇</div><h3>Travel assistance</h3><p>Send your travel questions and let us understand the support you need.</p><a href="#contact">Contact Travifly →</a></article>
+</div></div></section>
+<section class="section" id="travel-options"><div class="wrap"><span class="kicker">Travel options</span><h2>Flights and hotels listed by Travifly</h2><p class="intro">Explore options added by our team. Send a request and we will confirm availability and the final price before you make any commitment.</p><h3 style="color:var(--navy);margin-top:28px">Available flight options</h3><div class="listing-grid" id="publicFlights"><p class="intro">Loading flight options…</p></div><h3 style="color:var(--navy);margin-top:38px">Featured hotels and stays</h3><div class="listing-grid" id="publicHotels"><p class="intro">Loading hotel options…</p></div><p class="listing-note">Please note: these are Travifly-listed offers, not live airline or hotel inventory. Availability and prices must be confirmed by Travifly. A request is not a confirmed booking.</p></div></section>
+<section class="section" id="about"><div class="wrap about"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1100&q=80" alt="Beautiful lake and mountains"><div><span class="kicker">A better way to begin</span><h2>Every great adventure starts with a plan.</h2><p>Travifly is being created to make travel discovery and enquiries feel clear, welcoming and convenient. We bring travel inspiration and useful options together, so you can take your next step with greater confidence.</p><div class="ticks"><span><b>✓</b> International destinations</span><span><b>✓</b> Simple enquiry process</span><span><b>✓</b> Partner booking options</span><span><b>✓</b> Helpful travel support</span></div><a class="btn dark" href="#contact">Let's plan together →</a></div></div></section>
+<section class="section soft"><div class="wrap"><div class="cta"><div><span class="eyebrow">Your next chapter starts here</span><h2>Where will your journey take you?</h2><p>Share your travel idea with us. Start with a question, a destination or a dream trip.</p></div><a class="btn gold" href="#contact">Talk to Travifly →</a></div></div></section>
+<section class="section" id="contact"><div class="wrap"><span class="kicker">We’re ready when you are</span><h2>Send us your travel enquiry</h2><p class="intro">Tell us a little about your plans. Your enquiry will be securely sent to the Travifly team.</p>
+<div class="contact"><div class="contact-info"><h3>Let's make travel happen.</h3><p>Whether you know exactly where you want to go or you’re still exploring, start a conversation with Travifly.</p><strong>Our promise</strong>Your Journey, Our Priority.<strong>Travel coverage</strong>Africa · Asia · Europe · Americas · Middle East · Oceania<strong>Contact channel</strong>Email us at <a href="mailto:support@travifly.com.ng" style="display:inline;color:#e6c47e;text-decoration:underline">support@travifly.com.ng</a>.<br><br>Message us on Telegram: <a href="https://t.me/Traviflypport" target="_blank" rel="noopener noreferrer" style="display:inline;color:#e6c47e;text-decoration:underline">@Traviflypport</a>.</div>
+<form class="form" id="enquiryForm"><h3>Tell us about your trip</h3><div class="grid">
+<div class="field"><label for="name">Full name</label><input id="name" required placeholder="Your name"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" placeholder="Your phone number"></div><div class="field"><label for="destinationContact">Destination</label><input id="destinationContact" placeholder="Where would you like to go?"></div><div class="field"><label for="service">Service needed</label><select id="service"><option>Flight enquiry</option><option>Hotel enquiry</option><option>Holiday package</option><option>Tour or experience</option><option>Airport transfer</option><option>Other travel question</option></select></div>
+<div class="field wide"><label for="message">Your travel plans</label><textarea id="message" required placeholder="Where would you like to go, when, and how many people are travelling?"></textarea></div>
+<div class="wide"><button class="btn gold" type="submit">Send my enquiry →</button><p class="note">Your enquiry is sent securely to Travifly when you submit this form. Do not include payment-card details.</p><div class="message" id="status" role="status"></div></div>
+</div></form></div></div></section>
+</main>
+<div id="destinationDialog" class="destination-dialog" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="destinationDialogTitle">
+  <div class="destination-dialog-card"><button type="button" class="dialog-close" id="closeDestinationDialog" aria-label="Close destination details">×</button><img id="destinationDialogImage" src="" alt=""/><div class="destination-dialog-content"><span class="kicker" id="destinationDialogCountry"></span><h2 id="destinationDialogTitle">Explore destination</h2><p id="destinationDialogDescription"></p><button type="button" class="btn gold" id="planDestination">Plan a trip here →</button></div></div>
+</div>
+<footer><div class="wrap"><div class="foot"><div><a class="logo" style="color:white" href="#home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="11.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 16h22M16 4.5c3.3 3.2 5 7 5 11.5s-1.7 8.3-5 11.5c-3.3-3.2-5-7-5-11.5s1.7-8.3 5-11.5Z" stroke="currentColor" stroke-width="1.35"/><path d="m8.5 21 13-10-4 9-3.2-2.3L8.5 21Z" fill="currentColor"/></svg></span>Travi<span>fly</span></a><p>Discover the world with confidence. Travel inspiration, useful options and a simpler way to begin planning.</p><p><b style="color:#e6c47e">Your Journey, Our Priority.</b></p></div><div><h4>Discover</h4><a href="#destinations">Destinations</a><a href="#services">Flights</a><a href="#services">Hotels</a><a href="#packages">Holiday packages</a></div><div><h4>Travifly</h4><a href="#about">About us</a><a href="#contact">Contact</a><a href="#contact">Travel enquiries</a><a href="mailto:support@travifly.com.ng">Email Travifly</a><a href="https://t.me/Traviflypport" target="_blank" rel="noopener noreferrer">Telegram support</a></div><div><h4>Information</h4><a href="#contact">Privacy policy</a><a href="#contact">Terms & conditions</a><a href="#contact">FAQs</a></div></div><div class="copy">© <span id="year"></span> Travifly. All rights reserved. Travel options and enquiries are available online. Partner booking integrations are being configured.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = 'https://fbnfucffgklyfmgfvwnw.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_p7ZAUq7k7MSmRqfsYT3K1w_B3yin1iS';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Load only published destinations and travel packages from Supabase.
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const destinationFallbacks = {
+  'Dubai':'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=850&q=80',
+  'Tokyo':'https://images.unsplash.com/photo-1540959733332-eab4de4cba6f?auto=format&fit=crop&w=850&q=80',
+  'Paris':'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=850&q=80',
+  'New York':'https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=850&q=80',
+  'Cape Town':'https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=850&q=80',
+  'Nairobi':'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=850&q=80',
+  'Singapore':'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=850&q=80',
+  'Sydney':'https://images.unsplash.com/photo-1506973035872-a4nec7d5d2d3?auto=format&fit=crop&w=850&q=80',
+  'Lagos':'https://images.unsplash.com/photo-1577979749830-f1d742b96791?auto=format&fit=crop&w=850&q=80',
+  'London':'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=850&q=80'
+};
+function requestListedOption(service, title, details){
+  document.getElementById('service').value=service;
+  document.getElementById('destinationContact').value=title;
+  document.getElementById('message').value='I am interested in this Travifly-listed option: '+title+'. '+details+' Please confirm current availability and the final price.';
+  document.getElementById('contact').scrollIntoView({behavior:'smooth',block:'start'});
+}
+async function loadPublicFlights(){
+  const box=document.getElementById('publicFlights');
+  try{
+    const {data,error}=await supabaseClient.from('flights').select('airline,origin,destination,departure_date,return_date,price,currency,description,booking_url,featured').eq('published',true).order('featured',{ascending:false}).limit(9);
+    if(error) throw error;
+    if(!data?.length){box.innerHTML='<p class="intro">Flight options will appear here when the Travifly team publishes them.</p>';return;}
+    box.innerHTML=data.map(f=>{
+      const route=escapeHTML(f.origin)+' → '+escapeHTML(f.destination);
+      const dates=f.departure_date?new Date(f.departure_date+'T00:00:00').toLocaleDateString(): 'Flexible date';
+      const ret=f.return_date?' · Return: '+new Date(f.return_date+'T00:00:00').toLocaleDateString():'';
+      const details='Airline: '+f.airline+'. Route: '+f.origin+' to '+f.destination+'. Departure: '+dates+(f.return_date?ret:'')+'.';
+      return `<article class="listing-card"><div class="listing-body"><small>${escapeHTML(f.airline||'Flight option')}</small><h3>${route}</h3><p>Departure: ${escapeHTML(dates)}${f.return_date?' · Return: '+escapeHTML(new Date(f.return_date+'T00:00:00').toLocaleDateString()):''}</p><p>${escapeHTML(f.description||'Contact Travifly for flight details.')}</p><div class="listing-price">${escapeHTML(f.currency||'NGN')} ${Number(f.price||0).toLocaleString()}</div><button class="btn dark" type="button" data-flight-request="${escapeHTML(encodeURIComponent(details))}" data-flight-title="${escapeHTML(encodeURIComponent(f.airline+' — '+f.origin+' to '+f.destination))}">Request this flight →</button>${f.booking_url?`<p><a href="${escapeHTML(f.booking_url)}" target="_blank" rel="noopener noreferrer">View partner booking page</a></p>`:''}</div></article>`;
+    }).join('');
+    box.querySelectorAll('[data-flight-request]').forEach(b=>b.addEventListener('click',()=>requestListedOption('Flight enquiry',decodeURIComponent(b.dataset.flightTitle),decodeURIComponent(b.dataset.flightRequest))));
+  }catch(error){console.error('Flight options unavailable:',error);box.innerHTML='<p class="intro">Flight options are temporarily unavailable. Please contact Travifly for assistance.</p>';}
+}
+async function loadPublicHotels(){
+  const box=document.getElementById('publicHotels');
+  try{
+    const {data,error}=await supabaseClient.from('hotels').select('name,description,star_rating,price_per_night,currency,image_url,booking_url,featured,destinations(name,country)').eq('published',true).order('featured',{ascending:false}).limit(9);
+    if(error) throw error;
+    if(!data?.length){box.innerHTML='<p class="intro">Hotel options will appear here when the Travifly team publishes them.</p>';return;}
+    box.innerHTML=data.map(h=>{
+      const place=h.destinations?`${h.destinations.name}, ${h.destinations.country}`:'Selected destination';
+      const details='Hotel: '+h.name+'. Destination: '+place+'. Price shown per night: '+(h.currency||'NGN')+' '+Number(h.price_per_night||0).toLocaleString()+'.';
+      const img=h.image_url||'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80';
+      return `<article class="listing-card"><img src="${escapeHTML(img)}" alt="${escapeHTML(h.name)}" loading="lazy"><div class="listing-body"><small>${escapeHTML(place)}${h.star_rating?' · '+escapeHTML(h.star_rating)+' star':''}</small><h3>${escapeHTML(h.name)}</h3><p>${escapeHTML(h.description||'Contact Travifly for hotel details.')}</p><div class="listing-price">${escapeHTML(h.currency||'NGN')} ${Number(h.price_per_night||0).toLocaleString()} <small>/ night</small></div><button class="btn dark" type="button" data-hotel-request="${escapeHTML(encodeURIComponent(details))}" data-hotel-title="${escapeHTML(encodeURIComponent(h.name+' — '+place))}">Enquire about this hotel →</button>${h.booking_url?`<p><a href="${escapeHTML(h.booking_url)}" target="_blank" rel="noopener noreferrer">View partner booking page</a></p>`:''}</div></article>`;
+    }).join('');
+    box.querySelectorAll('[data-hotel-request]').forEach(b=>b.addEventListener('click',()=>requestListedOption('Hotel enquiry',decodeURIComponent(b.dataset.hotelTitle),decodeURIComponent(b.dataset.hotelRequest))));
+  }catch(error){console.error('Hotel options unavailable:',error);box.innerHTML='<p class="intro">Hotel options are temporarily unavailable. Please contact Travifly for assistance.</p>';}
+}
+async function loadPublicDestinations(){
+  const container=document.getElementById('destinationCards');
+  try{
+    const {data,error}=await supabaseClient.from('destinations')
+      .select('name,country,region,description,image_url')
+      .eq('published',true).order('created_at',{ascending:false});
+    if(error) throw error;
+    if(!data?.length){container.innerHTML='<p class="intro">New destinations are coming soon. Please check back.</p>';return;}
+    container.innerHTML=data.map(d=>{
+      const image=d.image_url || destinationFallbacks[d.name] || 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=850&q=80';
+      return `<button type="button" class="destination" data-destination-name="${escapeHTML(d.name)}" data-destination-country="${escapeHTML(d.country)}" data-destination-region="${escapeHTML(d.region || d.country)}" data-destination-description="${escapeHTML(d.description || `Discover ${d.name}, ${d.country} with Travifly. Contact us to discuss travel options and plans.`)}" data-destination-image="${escapeHTML(image)}" style="display:block;width:100%;padding:0;border:0;text-align:left;background:#ddd;cursor:pointer"><img src="${escapeHTML(image)}" alt="${escapeHTML(d.name)}, ${escapeHTML(d.country)}" loading="lazy"><div><small>${escapeHTML(d.region || d.country)}</small><h3>${escapeHTML(d.name)}, ${escapeHTML(d.country)}</h3></div></button>`;
+    }).join('');
+    container.querySelectorAll('[data-destination-name]').forEach(card=>card.addEventListener('click',()=>openDestination(card.dataset)));
+  }catch(error){
+    console.error('Could not load Travifly destinations:',error);
+    container.innerHTML='<p class="intro">Destinations are temporarily unavailable. Please try again later.</p>';
+  }
+}
+async function loadPublicPackages(){
+  const container=document.getElementById('packageCards');
+  try{
+    const {data,error}=await supabaseClient.from('travel_packages')
+      .select('title,description,price,currency,duration,image_url,destination_id,destinations(name,country)')
+      .eq('published',true).order('created_at',{ascending:false});
+    if(error) throw error;
+    if(!data?.length){container.innerHTML='<p class="intro">Our holiday packages are being prepared. Please check back soon.</p>';return;}
+    container.innerHTML=data.map(p=>{
+      const destination=p.destinations ? `${p.destinations.name}, ${p.destinations.country}` : 'Worldwide';
+      const image=p.image_url || destinationFallbacks[p.destinations?.name] || 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=80';
+      const amount=Number(p.price||0).toLocaleString(undefined,{maximumFractionDigits:2});
+      return `<article class="package-card"><img src="${escapeHTML(image)}" alt="${escapeHTML(p.title)}" loading="lazy"><div class="package-body"><small>${escapeHTML(destination)}</small><h3>${escapeHTML(p.title)}</h3><p>${escapeHTML(p.description || 'Contact Travifly for package details.')}</p><div class="package-meta"><span>${escapeHTML(p.duration || 'Flexible dates')}</span><span class="package-price">${escapeHTML(p.currency || 'NGN')} ${amount}</span></div><a class="btn dark" href="#contact" data-package="${escapeHTML(p.title)}">Enquire about package →</a></div></article>`;
+    }).join('');
+    container.querySelectorAll('[data-package]').forEach(link=>link.addEventListener('click',()=>{
+      document.getElementById('service').value='Holiday package';
+      document.getElementById('destinationContact').value=link.closest('.package-card').querySelector('small').textContent;
+      document.getElementById('message').value='I am interested in the '+link.dataset.package+' package. Please share availability and details.';
+      document.getElementById('contact').scrollIntoView({behavior:'smooth',block:'start'});
+      document.getElementById('name').focus({preventScroll:true});
+    }));
+  }catch(error){
+    console.error('Could not load Travifly packages:',error);
+    container.innerHTML='<p class="intro">Holiday packages are temporarily unavailable. Please try again later.</p>';
+  }
+}
+loadPublicDestinations();
+loadPublicFlights();
+loadPublicHotels();
+loadPublicPackages();
+
+const lang=document.getElementById('language'),currency=document.getElementById('currency');
+const savedLang=localStorage.getItem('travifly-language'),savedCurrency=localStorage.getItem('travifly-currency');
+if(savedLang&&[...lang.options].some(o=>o.value===savedLang))lang.value=savedLang;else{let b=(navigator.language||'en').slice(0,2);if([...lang.options].some(o=>o.value===b))lang.value=b}
+if(savedCurrency&&[...currency.options].some(o=>o.text===savedCurrency))currency.value=savedCurrency;
+lang.addEventListener('change',()=>{localStorage.setItem('travifly-language',lang.value);if(lang.value!=='en'){alert('This language option is saved, but full website translation is not connected yet. Travifly will continue displaying English content for now.');}document.documentElement.lang='en';});
+currency.addEventListener('change',()=>{localStorage.setItem('travifly-currency',currency.value);if(currency.value!=='NGN ₦'){alert('Currency preference saved. Live currency conversion is not connected yet, so package prices remain in their original currency.');}});
+const destinationDialog=document.getElementById('destinationDialog');
+let activeDestination=null;
+function openDestination(data){
+  activeDestination=data;
+  document.getElementById('destinationDialogImage').src=data.destinationImage;
+  document.getElementById('destinationDialogImage').alt=data.destinationName+', '+data.destinationCountry;
+  document.getElementById('destinationDialogCountry').textContent=data.destinationRegion||data.destinationCountry;
+  document.getElementById('destinationDialogTitle').textContent=data.destinationName+', '+data.destinationCountry;
+  document.getElementById('destinationDialogDescription').textContent=data.destinationDescription||'Contact Travifly to discuss travel options and plans.';
+  destinationDialog.classList.add('open');destinationDialog.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';document.getElementById('closeDestinationDialog').focus();
+}
+function closeDestination(){destinationDialog.classList.remove('open');destinationDialog.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+document.getElementById('closeDestinationDialog').addEventListener('click',closeDestination);
+destinationDialog.addEventListener('click',e=>{if(e.target===destinationDialog)closeDestination()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&destinationDialog.classList.contains('open'))closeDestination()});
+document.getElementById('planDestination').addEventListener('click',()=>{if(!activeDestination)return;document.getElementById('destinationContact').value=activeDestination.destinationName+', '+activeDestination.destinationCountry;document.getElementById('service').value='Other travel question';document.getElementById('message').value='I would like to plan a trip to '+activeDestination.destinationName+', '+activeDestination.destinationCountry+'. Please share travel options and details.';closeDestination();document.getElementById('contact').scrollIntoView({behavior:'smooth',block:'start'});document.getElementById('name').focus({preventScroll:true});});
+// Service links preselect the correct enquiry type instead of sending every service as a generic request.
+document.querySelectorAll('.service a[href="#contact"]').forEach(link=>link.addEventListener('click',()=>{const card=link.closest('.service');const title=card.querySelector('h3').textContent.toLowerCase();const mapping=title.includes('flight')?'Flight enquiry':title.includes('hotel')?'Hotel enquiry':title.includes('holiday')?'Holiday package':title.includes('tour')?'Tour or experience':title.includes('transfer')?'Airport transfer':'Other travel question';document.getElementById('service').value=mapping;document.getElementById('destinationContact').value='';document.getElementById('message').value='I would like information about '+title+'. Please contact me with the available options.';}));
+const tripType=document.getElementById('tripType');
+const quickExtra=document.getElementById('quickExtra');
+const travellersLabel=document.getElementById('travellersLabel');
+function updateQuickFields(){
+ const type=tripType.value;
+ const fields={
+  'Flights':`<div class="field"><label for="qOrigin">Departure city</label><input id="qOrigin" placeholder="e.g. Lagos"></div><div class="field"><label for="qJourney">Journey type</label><select id="qJourney"><option>Return</option><option>One way</option></select></div><div class="field"><label for="qCabin">Cabin class</label><select id="qCabin"><option>Economy</option><option>Premium Economy</option><option>Business</option><option>First Class</option></select></div><p class="quick-help">Add your departure city, destination and preferred flight class.</p>`,
+  'Hotels':`<div class="field"><label for="qCheckout">Check-out date</label><input id="qCheckout" type="date"></div><div class="field"><label for="qRooms">Rooms</label><select id="qRooms"><option>1 room</option><option>2 rooms</option><option>3 rooms</option><option>4+ rooms</option></select></div><div class="field"><label for="qGuests">Guests</label><select id="qGuests"><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></div><p class="quick-help">Choose your check-in date above and add your check-out date and room needs.</p>`,
+  'Holiday packages':`<div class="field"><label for="qBudget">Estimated budget</label><select id="qBudget"><option>Not decided</option><option>Under NGN 300,000</option><option>NGN 300,000–700,000</option><option>NGN 700,000–1,500,000</option><option>Above NGN 1,500,000</option></select></div><div class="field"><label for="qDuration">Trip duration</label><select id="qDuration"><option>Flexible</option><option>1–3 days</option><option>4–7 days</option><option>8–14 days</option><option>More than 14 days</option></select></div><p class="quick-help">Share your budget and preferred holiday length.</p>`,
+  'Tour experiences':`<div class="field"><label for="qTour">Experience type</label><select id="qTour"><option>City sightseeing</option><option>Culture and history</option><option>Nature and adventure</option><option>Food and shopping</option><option>Family activities</option><option>Other</option></select></div><div class="field"><label for="qFlex">Date flexibility</label><select id="qFlex"><option>Exact date preferred</option><option>Dates are flexible</option></select></div><p class="quick-help">Tell us what kind of experience you would enjoy.</p>`,
+  'Airport transfers':`<div class="field"><label for="qPickup">Pickup location</label><input id="qPickup" placeholder="Airport, hotel or address"></div><div class="field"><label for="qDropoff">Drop-off location</label><input id="qDropoff" placeholder="Where should we take you?"></div><div class="field"><label for="qVehicle">Vehicle preference</label><select id="qVehicle"><option>Standard</option><option>Executive</option><option>Family / group</option></select></div><p class="quick-help">Enter your pickup and drop-off locations. Add the pickup date above.</p>`
+ };
+ travellersLabel.textContent=type==='Hotels'?'Guests':type==='Airport transfers'?'Passengers':'Travellers';
+ quickExtra.innerHTML=fields[type]||'';
+}
+tripType.addEventListener('change',updateQuickFields);updateQuickFields();
+document.getElementById('quickForm').addEventListener('submit',e=>{e.preventDefault();const t=tripType.value;const map={'Flights':'Flight enquiry','Hotels':'Hotel enquiry','Holiday packages':'Holiday package','Tour experiences':'Tour or experience','Airport transfers':'Airport transfer'};document.getElementById('service').value=map[t]||'Other travel question';document.getElementById('destinationContact').value=document.getElementById('destination').value.trim();const extras=[...quickExtra.querySelectorAll('input,select')].map(el=>{const label=el.closest('.field')?.querySelector('label')?.textContent;return label&&el.value?label+': '+el.value:null}).filter(Boolean);document.getElementById('message').value=[`I am interested in ${t}.`,`Destination: ${document.getElementById('destination').value||'Not specified'}.`,`Travel date / check-in: ${document.getElementById('date').value||'Flexible'}.`,`Travellers: ${document.getElementById('travellers').value}.`,...extras].join('\n');document.getElementById('contact').scrollIntoView({behavior:'smooth'});});
+document.getElementById('enquiryForm').addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget;const button=form.querySelector('button[type=submit]');const s=document.getElementById('status');button.disabled=true;button.textContent='Sending enquiry...';s.classList.add('show');s.textContent='Please wait while we send your enquiry.';const payload={full_name:document.getElementById('name').value.trim(),email:document.getElementById('email').value.trim(),phone:document.getElementById('phone').value.trim()||null,service:document.getElementById('service').value,destination:document.getElementById('destinationContact').value.trim()||null,travel_date:null,message:document.getElementById('message').value.trim()};try{const {error}=await supabaseClient.from('enquiries').insert(payload);if(error)throw error;s.textContent='Thank you! Your enquiry has been sent to Travifly. Our team will review it and contact you.';s.style.background='#edf8ef';s.style.color='#216b37';form.reset()}catch(err){console.error('Travifly enquiry submission error:',err);s.textContent='Sorry, your enquiry could not be sent. Please try again later or contact Travifly.';s.style.background='#fff0f0';s.style.color='#9b2525'}finally{button.disabled=false;button.textContent='Send my enquiry →'}});
+</script>
+</body></html>
