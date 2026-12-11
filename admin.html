@@ -103,7 +103,7 @@
 <div id="dashNotice" class="notice"></div>
 </div></div></section></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
-const client=window.supabase.createClient('https://fbnfucffgklyfmgfvwnw.supabase.co','sb_publishable_p7ZAUq7k7MSmRqfsYT3K1w_C3yin1iS');
+const client=window.supabase.createClient('https://fbnfucffgklyfmgfuwnw.supabase.co','sb_publishable_p7ZAUq7k7MSmRqfsYT3K1w_B3yin1iS');
 const $=id=>document.getElementById(id);let records=[];let destinations=[];
 function note(id,msg,type=''){const e=$(id);e.textContent=msg;e.className='notice '+type;e.style.display='block'}
 async function isAdmin(){const {data:{user},error}=await client.auth.getUser();if(error||!user)return false;const r=await client.rpc('is_admin');return !r.error&&r.data===true}
